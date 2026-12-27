@@ -1,0 +1,5 @@
+bombelqvisuals (Fabric 1.21.4)
+1. Zainstaluj Java 21 JDK.
+2. Wypakuj ZIP i kliknij BUDUJ.bat.
+3. build/libs/bombelqvisuals-1.0.0.jar wrzuc do mods razem z Fabric API.
+Menu w grze: PRAWY SHIFT.
