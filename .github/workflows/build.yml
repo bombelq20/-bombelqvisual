@@ -13,7 +13,7 @@ jobs:
         with:
           gradle-version: '8.12'
       - run: gradle build
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
-          name: bombelqvisuals
           path: build/libs/*.jar
+          archive: false
